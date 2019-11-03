@@ -19,3 +19,6 @@
 # If you find a bug (not bug as Enemy in game), then write us, please.
 
 
+# Our group in vk: *** https://vk.com/2point_games
+
+
