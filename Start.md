@@ -4,5 +4,8 @@
 * Buy pc of your dreams;
 * Learn new languages;
 * Fix bugs;
-* 
+* Click mouse button;
+* Earn many money;
+* And listen opening "Ghost in Shell Stand Alone Complex 1-st";
+
 
