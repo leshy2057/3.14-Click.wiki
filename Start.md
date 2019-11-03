@@ -1,1 +1,2 @@
-Welcome to the 3.14-Click wiki!
+# Hi, it's our PyQt5 project for Yandex Lyceum.
+
