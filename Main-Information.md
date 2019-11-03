@@ -12,6 +12,10 @@
 ### _We use:_
 * PyQt5;
 * json, threading, sys (standart python libraries);
-* <del>Arms</del>
+* <del>Hands</del>
+
+### For delete progress delete file "savePlayer.save" and "saveEnemy.save". If you delete once of file, then game load only enemy or player. 
+
+# If you find a bug (not bug as Enemy in game), then write us, please.
 
 
