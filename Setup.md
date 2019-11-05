@@ -6,4 +6,5 @@
 ## 2. Enter to cmd command: "python setup.py build", setup starting.
 ![Tutorial 3](https://user-images.githubusercontent.com/48924544/68242496-b4797180-0021-11ea-8a64-070ca413254c.png)
 ## 3. After installing, your game will be have place 3.14-Click\Standalone\3.14 Click;
+![Tutor4](https://user-images.githubusercontent.com/48924544/68242535-c824d800-0021-11ea-85e7-ec8fb7c50342.png)
 ## 4. You can run PiClick.exe and play in our game)
