@@ -19,3 +19,5 @@
 
 # **Скриншоты**
 ![Screen1](https://user-images.githubusercontent.com/48924544/69478565-edc52600-0e04-11ea-95ea-fe8b972ae0e7.png)
+![Снимок](https://user-images.githubusercontent.com/48924544/69478587-3d0b5680-0e05-11ea-84a7-905db68fa673.PNG)
+
