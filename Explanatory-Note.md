@@ -15,9 +15,10 @@
 ## _2. Структура базы данных:_
 ### - phrases.db -> Phrases (Table) -> | id | phrase |;
 ## _2. Дополнительные фишки_:
-### - Анимация жука реализована с помощью threading;\
+### - Анимация жука реализована с помощью threading;
 
 # **Скриншоты**
 ![Screen1](https://user-images.githubusercontent.com/48924544/69478565-edc52600-0e04-11ea-95ea-fe8b972ae0e7.png)
 ![Снимок](https://user-images.githubusercontent.com/48924544/69478587-3d0b5680-0e05-11ea-84a7-905db68fa673.PNG)
+![Снимок2](https://user-images.githubusercontent.com/48924544/69478599-70e67c00-0e05-11ea-88e2-28f2504123cf.PNG)
 
